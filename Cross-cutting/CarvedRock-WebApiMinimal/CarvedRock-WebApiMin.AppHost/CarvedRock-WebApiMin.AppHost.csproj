@@ -1,0 +1,20 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.3.5">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>4dfd29d4-f931-4412-bd7e-a2363afeb14d</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.MySql" Version="13.3.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CarvedRock-MVC\CarvedRock-MVC\CarvedRock-MVC.csproj" />
+    <ProjectReference Include="..\CarvedRock-WebApi\CarvedRock-WebApi.csproj" />
+  </ItemGroup>
+
+</Project>
